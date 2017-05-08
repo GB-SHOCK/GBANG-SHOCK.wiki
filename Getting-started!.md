@@ -1,1 +1,2 @@
-# Get Eating Count Demo
+# Gbangshock API Demo
+
