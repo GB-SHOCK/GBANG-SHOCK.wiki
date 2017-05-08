@@ -6,7 +6,7 @@ Welcome to the GBANG-SHOCK wiki!
 ### [3.1. Eating Monitoring](https://github.com/GB-SHOCK/gbangshock/wiki/3.1.-Eating-Monitoring)  
 ### [3.2. Moving Monitoring](https://github.com/GB-SHOCK/gbangshock/wiki/3.2.-Moving-Monitoring)  
 ### [3.3. Energy Balance Monitoring](https://github.com/GB-SHOCK/gbangshock/wiki/3.3-Energy-Balance-Monitoring)
-## [999. Energy Balance Monitoring](https://github.com/GB-SHOCK/gbangshock/wiki/999.-Getting-Started)  
+## [Getting Started!](https://github.com/GB-SHOCK/gbangshock/wiki/999.-Getting-Started!)  
   
 
  
